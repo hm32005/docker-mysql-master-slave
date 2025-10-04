@@ -2,9 +2,9 @@ services:
   mysql_source:
     image: mysql:8.4.0
     env_file:
-      - path: ../NoteBookManager/.env
+      - path: /.env
         required: true
-      - path: ../NoteBookManager/source/mysql_source.env
+      - path: ./source/mysql_source.env
         required: true
     container_name: "mysql_source"
     restart: "no"
@@ -22,9 +22,9 @@ services:
   mysql_replica:
     image: mysql:8.4.0
     env_file:
-      - path: ../NoteBookManager/.env
+      - path: /.env
         required: true
-      - path: ../NoteBookManager/replica/mysql_replica.env
+      - path: ./replica/mysql_replica.env
         required: true
     container_name: "mysql_replica"
     restart: "no"
