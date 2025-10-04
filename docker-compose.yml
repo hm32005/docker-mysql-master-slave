@@ -34,8 +34,6 @@ services:
       - mysql_source
     volumes:
       - ./replica/conf/mysql.conf.cnf:/etc/mysql/conf.d/mysql.conf.cnf
-      - ./replica/conf/setup_replication_replica.sql.template:/replica/conf/setup_replication_replica.sql.template
-      - ./replica/scripts/replica-entrypoint.sh:/bin/replica-entrypoint.sh
 #      - ./replica/data:/var/lib/mysql
     entrypoint: ["/bin/bash", "/bin/replica-entrypoint.sh"]
     networks:
